@@ -64,5 +64,6 @@ jobs:
       - name: "Python: Run tests"
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OPENAI_API_KEY: "REDACTED_OPENAI_KEY"
         run: |
           uv run pytest
